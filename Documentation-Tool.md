@@ -1,29 +1,29 @@
 # Documentation Tool
 ## Sphinx will be the documentation tool for our project.
 ### Sphinx's usage:
-> Sphinx is a process which makes creating intelligent and attractive documentation simple.
+* Sphinx is a process which makes creating intelligent and attractive documentation simple.
 
-> Sphinx is a documentation generator or tool that automatically generates cross-references, indices, and other metadata from a set of plain text source files.
+* Sphinx is a documentation generator or tool that automatically generates cross-references, indices, and other metadata from a set of plain text source files.
 
-> One of Sphinx's key goals is to make it simple to document objects (in a broad sense) in any domain.
+* One of Sphinx's key goals is to make it simple to document objects (in a broad sense) in any domain.
 
 ## Sphinx has some  distinct features:
 
-> **Structure of hierarchy:** A document tree can be easily defined, with automatic links to siblings, parents, and children.
+*  **Structure of hierarchy:** A document tree can be easily defined, with automatic links to siblings, parents, and children.
 
-> **Handling of code:** Pygments highlighter for automated highlighting
+*  **Handling of code:** Pygments highlighter for automated highlighting
 
-> **Indexes created automatically:** There are both universal and language-specific module indices.
+*  **Indexes created automatically:** There are both universal and language-specific module indices.
 
-> **Formats for output:** ePub, Texinfo, instructional pages, plain text, HTML (including Windows HTML Help), LaTeX (for printable PDF versions), ePub, Texinfo, plain text.
+*  **Formats for output:** ePub, Texinfo, instructional pages, plain text, HTML (including Windows HTML Help), LaTeX (for printable PDF versions), ePub, Texinfo, plain text.
 
 ## Sphinx's drawbacks:
 
-> The only disadvantage is that it takes some configuration (using Makefiles), and the documentation for getting started assumes that the user is starting from scratch.
+*  The only disadvantage is that it takes some configuration (using Makefiles), and the documentation for getting started assumes that the user is starting from scratch.
 
-> It can also be executed with a quickstart script that uses default settings, but this still necessitates numerous steps.
+*  It can also be executed with a quickstart script that uses default settings, but this still necessitates numerous steps.
 
->  Works with Python 2 and 3 and dynamically loads docstrings via introspection.
+*  Works with Python 2 and 3 and dynamically loads docstrings via introspection.
 
 ## How to Begin:
 
