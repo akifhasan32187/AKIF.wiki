@@ -44,7 +44,7 @@ Run $ sphinx-quickstart to get started.
 On Windows, open Command Prompt and type the command below.
 
 ### pip install -U sphinx
-Please be advised of this. [The Setup Procedure](https://www.youtube.com/watch?v=b4iFyrLQQh4&t=186s&ab_channel=avcourt)
+Please be advised of this. [The Setup Procedure](https://www.youtube.com/watch?v=5s3JvVqwESA&t=403s)
 
 ## Sphinx commenting style:
 
